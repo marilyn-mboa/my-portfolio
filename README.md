@@ -9,7 +9,6 @@ A fully responsive personal portfolio website built with React, TailwindCSS, and
 - **Smooth Animations**: Powered by Framer Motion
 - **Easy Content Updates**: JSON-based content management
 - **Contact Form**: EmailJS integration for contact functionality
-- **Blog System**: Markdown-based blog posts
 - **Modern UI**: Clean and professional design
 
 ## Pages/Sections
@@ -17,7 +16,6 @@ A fully responsive personal portfolio website built with React, TailwindCSS, and
 - **Home**: Hero section with introduction and call-to-action buttons
 - **About**: Profile, education, certifications, and skills
 - **Projects**: Showcase of projects with tech stack and links
-- **Blog**: Simple blog system with markdown support
 - **Contact**: Contact information and functional contact form
 
 ## Quick Start
