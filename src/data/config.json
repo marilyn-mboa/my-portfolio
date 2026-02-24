@@ -1,0 +1,185 @@
+{
+  "name": "Marilyn Mboa",
+  "title": "Cybersecurity Specialist",
+  "bio": "Passionate Cybersecurity Professional with hands-on experience in Vulnerability Assessment, Identity Management and IT Support. Security+ and Network+ certified, with solid knowledge of network security and Data Protection frameworks (GDPR, NIST, HIPAA, ISO 27001). Perfectly bilingual in English and French, and ready to contribute to enterprise security teams with cutting-edge skills in Python automation, network security, and ethical hacking.",  
+  "resumeUrl": "/documents/Piyush_Kumar_Resume.pdf",
+  "documents": {
+    "resume": "/documents/Piyush_Kumar_Resume.pdf",
+    "certificates": {
+      "networkplus": "/documents/Comptia_Network_certificate.pdf",
+      "securityplus": "/documents/Comptia_Security_certificate.pdf"
+    }
+  },
+  "phone": "+44 ",
+  "location": "London",
+  "education": [
+    {
+      "degree": "MEng Computer Science",
+      "college": "National Advanced School of Engineering of Yaounde",
+      "year": "2017 - 2022",
+      "location": "Yaounde, Cameroon"
+    },
+    {
+      "degree": "MSc Cyber Security",
+      "college": "Liverpool John Moores University",
+      "year": "2023 - 2025",
+      "location": "Liverpool, UK"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Cybersecurity Analyst",
+      "company": "Correct Travel",
+      "duration": "Sep 2023 - Present",
+      "location": "Remote, UK",
+      "description": [
+        "Conducted regular security audits, risk assessments, and vulnerability scans, contributing to proactive threat management."
+      ]
+    },
+    {
+      "title": "IT Analyst",
+      "company": "Digital Business Solutions Africa",
+      "duration": "June 2023 - Aug 2023",
+      "location": "Douala, Cameroon",
+      "description": [
+        "Translated complex technical risks into clear business language while delivering customer-focused support across core workplace platforms within SLA targets."
+      ]
+    },
+   
+    {
+      "title": "IT Security Project Manager",
+      "company": "MOOBIFUN",
+      "duration": "Oct. 2022 - Apr. 2023",
+      "location": "Yaounde, Cameroon",
+      "description": [
+        "Coordinated change and escalation processes, improved incident documentation and knowledge reuse, delivered security awareness training to enhance service reliability and strengthen cybersecurity posture."
+      ]
+    },
+    {
+      "title": "IT Analyst",
+      "company": "MOOBIFUN",
+      "duration": "Oct. 2022 - Apr. 2023",
+      "location": "Yaounde, Cameroon",
+      "description": [
+        "Provided Service Desk support through alert monitoring, incident triage, and escalation, while supporting endpoint management, application deployment, and patch/BitLocker compliance to maintain SLA performance and strengthen endpoint security."
+      ]
+    },
+    {
+      "title": "Cybersecurity & Software Engineering Intern",
+      "company": "National Agency for ICT",
+      "duration": "Mar. 2021 - Aug. 2021",
+      "location": "Yaounde, Cameroon",
+      "description": [
+        "SQL Database hardening and optimization",
+        "Performed a secure-by-design development of proprietary sofware, in accordance with OWASP top 10 best practices"
+      ]
+    },
+    {
+      "title": "Cyber Security Intern",
+      "company": "Megasoft SARL",
+      "duration": "July 2020 - Sep. 2020",
+      "location": "Yaounde, Cameroon",
+      "certificateId": "",
+      "techLead": "",
+      "description": [
+        "Diagnosed network issues, managed identity & access controls, and implemented proxy, VPN, and security measures to strengthen infrastructure protection."
+      ]
+    }
+  ],
+  "patent": {
+    "title": "A Secure Password Management Device with Encryption, Multi-Factor Authentication, and Training",
+    "referenceNumber": "202421101247",
+    "status": "Published",
+    "description": "Invented and developed an innovative password management solution, Cipher Lock, to enhance cybersecurity. The device generates and retrieves unique, site-specific, hashed passwords using SHA-256 encryption. It incorporates features such as user training modules."
+  },
+  "bugBounty": {
+    "totalFindings": "2",
+    "companiesHelped": "2",
+    "criticalVulns": "1",
+    "findings": [
+      {
+        "id": 1,
+        "company": "Chembx",
+        "vulnerability": "Anonymous Diffie-Hellman Key Exchange MitM Vulnerability",
+        "severity": "High",
+        "service": "FTP Service (Port 21)",
+        "impact": "Data confidentiality and integrity compromise through man-in-the-middle attacks",
+        "status": "Responsibly Disclosed",
+        "date": "December 2024",
+        "description": "Identified anonymous DH key exchange allowing MitM attacks on encrypted FTP communications"
+      },
+      {
+        "id": 2,
+        "company": "Technos",
+        "vulnerability": "SQL Injection in news-details.php",
+        "severity": "Critical",
+        "service": "Web Application (MySQL Database)",
+        "impact": "Complete database access, table enumeration, and data extraction",
+        "status": "Responsibly Disclosed",
+        "date": "July 2024",
+        "description": "Discovered boolean-based blind SQL injection bypassing ModSecurity WAF using advanced tamper scripts"
+      }
+    ]
+  },
+  "portswigger": {
+    "totalLabs": 12,
+    "apprenticeLabs": 4,
+    "practitionerLabs": 8,
+    "categories": [
+      {
+        "name": "Path Traversal",
+        "labs": [
+          "File path traversal, simple case",
+          "File path traversal, traversal sequences blocked with absolute path bypass",
+          "File path traversal, traversal sequences stripped non-recursively",
+          "File path traversal, traversal sequences stripped with superfluous URL-decode",
+          "File path traversal, validation of start of path",
+          "File path traversal, validation of file extension with null byte bypass"
+        ]
+      },
+      {
+        "name": "Business Logic Vulnerabilities",
+        "labs": [
+          "Excessive trust in client-side controls"
+        ]
+      },
+      {
+        "name": "API Testing",
+        "labs": [
+          "Exploiting an API endpoint using documentation"
+        ]
+      },
+      {
+        "name": "SQL Injection",
+        "labs": [
+          "SQL injection vulnerability in WHERE clause allowing retrieval of hidden data",
+          "SQL injection vulnerability allowing login bypass",
+          "SQL injection attack, querying the database type and version on Oracle",
+          "SQL injection attack, querying the database type and version on MySQL and Microsoft",
+          "SQL injection attack, listing the database contents on non-Oracle databases"
+        ]
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "title": "Security+",
+      "issuer": "CompTIA",
+      "year": "Nov. 2024",
+      "certificateUrl": "/documents/Comptia_Security_certificate.pdf"
+    },
+    {
+      "title": "Network+",
+      "issuer": "CompTIA",
+      "year": "Nov. 2025",
+      "certificateUrl": "/documents/Comptia_Network_certificate.pdf"
+    }
+  ],
+  "contact": {
+    "email": "marilynmboa.wksp@gmail.com",
+    "linkedin": "https://linkedin.com/in/marilyn-mboa-03880520a",
+    "github": "https://github.com/marilyn-mboa",
+    "tryhackme": "https://tryhackme.com/p/marilyn.mb",
+    "phone": "+44"
+  }
+}

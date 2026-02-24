@@ -1,0 +1,16 @@
+[ 
+   {
+    "id": 1,
+    "title": "Project 1",
+    "techStack": ["1", "2"],
+    "description": [
+      "D",
+      "F",
+      "I"
+    ],
+    "github": "https://github.com/marilyn-mboa",
+    "image": "/project1.jpg"
+  }
+ 
+]
+
